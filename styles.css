@@ -1,0 +1,228 @@
+ *
+  {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: linear-gradient(135deg, #f5e6d3 0%, #e8d5c4 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff9f0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border: 3px solid #8b6f47;
+            position: relative;
+        }
+
+        /* Efecto de papel vintage */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 2px,
+                rgba(139, 111, 71, 0.03) 2px,
+                rgba(139, 111, 71, 0.03) 4px
+            );
+            pointer-events: none;
+        }
+
+        header {
+            background: #8b6f47;
+            color: #fff9f0;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px double #5d4a30;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .photo-container {
+            text-align: center;
+            padding: 30px 0 20px;
+        }
+
+        .photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid #8b6f47;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            object-fit: cover;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 35px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.6);
+            border-left: 4px solid #8b6f47;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #5d4a30;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #8b6f47;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2::before {
+            content: '★ ';
+            color: #c9a869;
+        }
+
+        .perfil-text {
+            line-height: 1.8;
+            text-align: justify;
+            color: #4a3f2f;
+            font-size: 1.05em;
+        }
+
+        .info-item {
+            margin: 12px 0;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 5px;
+        }
+
+        .info-item strong {
+            color: #5d4a30;
+            display: inline-block;
+            min-width: 80px;
+        }
+
+        .estudio-item {
+            margin: 15px 0;
+            padding: 15px;
+            background: rgba(201, 168, 105, 0.1);
+            border-left: 3px solid #c9a869;
+            border-radius: 3px;
+        }
+
+        .estudio-item h3 {
+            color: #5d4a30;
+            margin-bottom: 5px;
+            font-size: 1.2em;
+        }
+
+        .estudio-item p {
+            color: #6b5d4f;
+            font-style: italic;
+        }
+
+        footer {
+            background: #8b6f47;
+            color: #fff9f0;
+            text-align: center;
+            padding: 20px;
+            border-top: 5px double #5d4a30;
+        }
+
+        /* Decoración vintage */
+        .ornament {
+            text-align: center;
+            color: #c9a869;
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+
+        /* Responsive para Tablet */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .photo {
+                width: 150px;
+                height: 150px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+
+        /* Responsive para Celular */
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.5em;
+                letter-spacing: 1px;
+            }
+
+            .subtitle {
+                font-size: 0.9em;
+            }
+
+            .photo {
+                width: 130px;
+                height: 130px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+
+            section {
+                padding: 12px;
+                margin-bottom: 20px;
+            }
+
+            h2 {
+                font-size: 1.3em;
+            }
+
+            .perfil-text {
+                font-size: 0.95em;
+            }
+
+            .info-item strong {
+                display: block;
+                margin-bottom: 5px;
+            }
+        }
